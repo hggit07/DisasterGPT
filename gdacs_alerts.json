@@ -1,6 +1,18 @@
 [
     {
-        "guid": -4448121656235730719,
+        "guid": 9006600035155315711,
+        "title": "Earthquake in Chile",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1584474&episodeid=1754574&eventtype=EQ",
+        "published": "2026-12-26T14:57:32",
+        "summary": "Earthquake in Chile",
+        "event_type": "EQ",
+        "alert_level": "Green",
+        "country": "Chile",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Earthquake in Chile\nEvent Type: EQ\nAlert Level: Green\nCountry: Chile\nDetails: Earthquake in Chile"
+    },
+    {
+        "guid": -6464573406054779964,
         "title": "Earthquake in China",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ",
         "published": "2026-12-26T08:58:07",
@@ -12,7 +24,7 @@
         "full_text": "GDACS Alert: Earthquake in China\nEvent Type: EQ\nAlert Level: Orange\nCountry: China\nDetails: Earthquake in China"
     },
     {
-        "guid": -3654123633736728592,
+        "guid": -8683425402726951695,
         "title": "Earthquake in India",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584448&episodeid=1754547&eventtype=EQ",
         "published": "2026-12-26T08:56:05",
@@ -24,7 +36,7 @@
         "full_text": "GDACS Alert: Earthquake in India\nEvent Type: EQ\nAlert Level: Green\nCountry: India\nDetails: Earthquake in India"
     },
     {
-        "guid": -5742721177895992067,
+        "guid": -6199397705274899282,
         "title": "Earthquake in Mid-Indian Ridge",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584443&episodeid=1754539&eventtype=EQ",
         "published": "2026-12-26T07:41:39",
@@ -36,7 +48,7 @@
         "full_text": "GDACS Alert: Earthquake in Mid-Indian Ridge\nEvent Type: EQ\nAlert Level: Green\nCountry: Mid-Indian Ridge\nDetails: Earthquake in Mid-Indian Ridge"
     },
     {
-        "guid": 598088425766839901,
+        "guid": -7015224368197295881,
         "title": "Earthquake in Solomon Islands",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584438&episodeid=1754533&eventtype=EQ",
         "published": "2026-12-26T05:05:02",
@@ -48,7 +60,7 @@
         "full_text": "GDACS Alert: Earthquake in Solomon Islands\nEvent Type: EQ\nAlert Level: Green\nCountry: Solomon Islands\nDetails: Earthquake in Solomon Islands"
     },
     {
-        "guid": -6025443093756168415,
+        "guid": -3464858537950431567,
         "title": "Earthquake in Japan",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584407&episodeid=1754514&eventtype=EQ",
         "published": "2026-12-26T01:53:56",
@@ -60,7 +72,7 @@
         "full_text": "GDACS Alert: Earthquake in Japan\nEvent Type: EQ\nAlert Level: Green\nCountry: Japan\nDetails: Earthquake in Japan"
     },
     {
-        "guid": -493626707739029209,
+        "guid": -6220780069050655516,
         "title": "Forest fires in Australia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034752&episodeid=2&eventtype=WF",
         "published": "2026-12-23T00:00:00",
@@ -72,7 +84,19 @@
         "full_text": "GDACS Alert: Forest fires in Australia\nEvent Type: WF\nAlert Level: Green\nCountry: Australia\nDetails: Forest fires in Australia"
     },
     {
-        "guid": -6687417213245580495,
+        "guid": -3125213937630560876,
+        "title": "Forest fires in South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034755&episodeid=1&eventtype=WF",
+        "published": "2026-12-23T00:00:00",
+        "summary": "Forest fires in South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+    },
+    {
+        "guid": 5877541671310194241,
         "title": "Forest fires in Australia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034751&episodeid=2&eventtype=WF",
         "published": "2026-12-24T00:00:00",
@@ -84,7 +108,7 @@
         "full_text": "GDACS Alert: Forest fires in Australia\nEvent Type: WF\nAlert Level: Green\nCountry: Australia\nDetails: Forest fires in Australia"
     },
     {
-        "guid": -6687417213245580495,
+        "guid": 5877541671310194241,
         "title": "Forest fires in Australia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034754&episodeid=1&eventtype=WF",
         "published": "2026-12-24T00:00:00",
@@ -96,9 +120,45 @@
         "full_text": "GDACS Alert: Forest fires in Australia\nEvent Type: WF\nAlert Level: Green\nCountry: Australia\nDetails: Forest fires in Australia"
     },
     {
-        "guid": -8842657286385101319,
+        "guid": -6348372597383861153,
+        "title": "Forest fires in South Sudan, Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034547&episodeid=27&eventtype=WF",
+        "published": "2026-12-11T00:00:00",
+        "summary": "Forest fires in South Sudan, Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan, Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan, Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Central African Republic\nDetails: Forest fires in South Sudan, Central African Republic"
+    },
+    {
+        "guid": 5544182477199430877,
+        "title": "Forest fires in Central African Republic, South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=36&eventtype=WF",
+        "published": "2026-12-12T00:00:00",
+        "summary": "Forest fires in Central African Republic, South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic, South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, South Sudan\nDetails: Forest fires in Central African Republic, South Sudan"
+    },
+    {
+        "guid": -132305849461542286,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034479&episodeid=18&eventtype=WF",
+        "published": "2026-12-12T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 858405927117932287,
         "title": "Forest fires in Chad",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=18&eventtype=WF",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=19&eventtype=WF",
         "published": "2026-12-12T00:00:00",
         "summary": "Forest fires in Chad",
         "event_type": "WF",
@@ -108,7 +168,19 @@
         "full_text": "GDACS Alert: Forest fires in Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Chad\nDetails: Forest fires in Chad"
     },
     {
-        "guid": -4702899418872689066,
+        "guid": -4673455232703760164,
+        "title": "Forest fires in South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034684&episodeid=10&eventtype=WF",
+        "published": "2026-12-12T00:00:00",
+        "summary": "Forest fires in South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+    },
+    {
+        "guid": -4724932724780315457,
         "title": "Forest fires in Senegal, Gambia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034698&episodeid=5&eventtype=WF",
         "published": "2026-12-12T00:00:00",
@@ -120,9 +192,21 @@
         "full_text": "GDACS Alert: Forest fires in Senegal, Gambia\nEvent Type: WF\nAlert Level: Green\nCountry: Senegal, Gambia\nDetails: Forest fires in Senegal, Gambia"
     },
     {
-        "guid": -8709839897211015981,
+        "guid": -697933496795991675,
+        "title": "Forest fires in Ethiopia, South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034715&episodeid=6&eventtype=WF",
+        "published": "2026-12-12T00:00:00",
+        "summary": "Forest fires in Ethiopia, South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Ethiopia, South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Ethiopia, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Ethiopia, South Sudan\nDetails: Forest fires in Ethiopia, South Sudan"
+    },
+    {
+        "guid": 2027254581018915658,
         "title": "Forest fires in Chad",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=19&eventtype=WF",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=20&eventtype=WF",
         "published": "2026-12-13T00:00:00",
         "summary": "Forest fires in Chad",
         "event_type": "WF",
@@ -132,19 +216,31 @@
         "full_text": "GDACS Alert: Forest fires in Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Chad\nDetails: Forest fires in Chad"
     },
     {
-        "guid": -4292527930421954367,
-        "title": "Forest fires in South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=10&eventtype=WF",
+        "guid": 6340013188056628811,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034713&episodeid=11&eventtype=WF",
         "published": "2026-12-13T00:00:00",
-        "summary": "Forest fires in South Sudan",
+        "summary": "Forest fires in Central African Republic",
         "event_type": "WF",
         "alert_level": "Green",
-        "country": "South Sudan",
+        "country": "Central African Republic",
         "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
     },
     {
-        "guid": 234576947512096824,
+        "guid": -8987761681314756486,
+        "title": "Forest fires in South Sudan, Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=11&eventtype=WF",
+        "published": "2026-12-13T00:00:00",
+        "summary": "Forest fires in South Sudan, Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan, Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan, Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Sudan\nDetails: Forest fires in South Sudan, Sudan"
+    },
+    {
+        "guid": 973292701228643676,
         "title": "Forest fires in Ghana",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034711&episodeid=10&eventtype=WF",
         "published": "2026-12-14T00:00:00",
@@ -156,7 +252,7 @@
         "full_text": "GDACS Alert: Forest fires in Ghana\nEvent Type: WF\nAlert Level: Green\nCountry: Ghana\nDetails: Forest fires in Ghana"
     },
     {
-        "guid": -7201047410118184648,
+        "guid": -1521180607988303579,
         "title": "Forest fires in Nigeria",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034744&episodeid=3&eventtype=WF",
         "published": "2026-12-14T00:00:00",
@@ -168,9 +264,21 @@
         "full_text": "GDACS Alert: Forest fires in Nigeria\nEvent Type: WF\nAlert Level: Green\nCountry: Nigeria\nDetails: Forest fires in Nigeria"
     },
     {
-        "guid": 7494626657095215356,
+        "guid": 1695945579412747432,
         "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034745&episodeid=4&eventtype=WF",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034756&episodeid=1&eventtype=WF",
+        "published": "2026-12-14T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 3690942069259740605,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034636&episodeid=14&eventtype=WF",
         "published": "2026-12-15T00:00:00",
         "summary": "Forest fires in Central African Republic",
         "event_type": "WF",
@@ -180,7 +288,19 @@
         "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
     },
     {
-        "guid": -8824287066897311895,
+        "guid": 3690942069259740605,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034745&episodeid=5&eventtype=WF",
+        "published": "2026-12-15T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 8626696780688842749,
         "title": "Forest fires in Australia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034570&episodeid=29&eventtype=WF",
         "published": "2026-12-16T00:00:00",
@@ -192,7 +312,31 @@
         "full_text": "GDACS Alert: Forest fires in Australia\nEvent Type: WF\nAlert Level: Green\nCountry: Australia\nDetails: Forest fires in Australia"
     },
     {
-        "guid": 3945237351571682635,
+        "guid": -6832716334090872315,
+        "title": "Forest fires in Central African Republic, Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034647&episodeid=17&eventtype=WF",
+        "published": "2026-12-16T00:00:00",
+        "summary": "Forest fires in Central African Republic, Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic, Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic, Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, Sudan\nDetails: Forest fires in Central African Republic, Sudan"
+    },
+    {
+        "guid": -7517017379145479291,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034723&episodeid=9&eventtype=WF",
+        "published": "2026-12-16T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": -3863648385998139585,
         "title": "Forest fires in Nigeria",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034750&episodeid=2&eventtype=WF",
         "published": "2026-12-16T00:00:00",
@@ -204,7 +348,7 @@
         "full_text": "GDACS Alert: Forest fires in Nigeria\nEvent Type: WF\nAlert Level: Green\nCountry: Nigeria\nDetails: Forest fires in Nigeria"
     },
     {
-        "guid": 7635253290753582283,
+        "guid": 264574069101163554,
         "title": "Forest fires in Senegal",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034626&episodeid=16&eventtype=WF",
         "published": "2026-12-17T00:00:00",
@@ -216,7 +360,43 @@
         "full_text": "GDACS Alert: Forest fires in Senegal\nEvent Type: WF\nAlert Level: Green\nCountry: Senegal\nDetails: Forest fires in Senegal"
     },
     {
-        "guid": 963547352676166477,
+        "guid": -8049905654607111920,
+        "title": "Forest fires in South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034644&episodeid=14&eventtype=WF",
+        "published": "2026-12-17T00:00:00",
+        "summary": "Forest fires in South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+    },
+    {
+        "guid": 3864428676804383268,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034645&episodeid=18&eventtype=WF",
+        "published": "2026-12-17T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 3864428676804383268,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034691&episodeid=9&eventtype=WF",
+        "published": "2026-12-17T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 5124311591311964056,
         "title": "Forest fires in Ghana",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034729&episodeid=5&eventtype=WF",
         "published": "2026-12-18T00:00:00",
@@ -228,9 +408,45 @@
         "full_text": "GDACS Alert: Forest fires in Ghana\nEvent Type: WF\nAlert Level: Green\nCountry: Ghana\nDetails: Forest fires in Ghana"
     },
     {
-        "guid": 1443574417814989261,
+        "guid": -2679728940453656847,
+        "title": "Forest fires in Central African Republic, Chad",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034736&episodeid=4&eventtype=WF",
+        "published": "2026-12-18T00:00:00",
+        "summary": "Forest fires in Central African Republic, Chad",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic, Chad",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic, Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, Chad\nDetails: Forest fires in Central African Republic, Chad"
+    },
+    {
+        "guid": -808387377411145230,
+        "title": "Forest fires in Central African Republic, Chad",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034717&episodeid=9&eventtype=WF",
+        "published": "2026-12-19T00:00:00",
+        "summary": "Forest fires in Central African Republic, Chad",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic, Chad",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic, Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, Chad\nDetails: Forest fires in Central African Republic, Chad"
+    },
+    {
+        "guid": 7685517770449911201,
+        "title": "Forest fires in South Sudan, Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034735&episodeid=2&eventtype=WF",
+        "published": "2026-12-19T00:00:00",
+        "summary": "Forest fires in South Sudan, Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan, Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan, Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Central African Republic\nDetails: Forest fires in South Sudan, Central African Republic"
+    },
+    {
+        "guid": 4100678374559497546,
         "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034747&episodeid=3&eventtype=WF",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034747&episodeid=4&eventtype=WF",
         "published": "2026-12-19T00:00:00",
         "summary": "Forest fires in Central African Republic",
         "event_type": "WF",
@@ -240,9 +456,69 @@
         "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
     },
     {
-        "guid": 7772228989483392628,
+        "guid": -9103098685879808716,
+        "title": "Forest fires in South Sudan, Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=7&eventtype=WF",
+        "published": "2026-12-20T00:00:00",
+        "summary": "Forest fires in South Sudan, Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan, Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan, Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Central African Republic\nDetails: Forest fires in South Sudan, Central African Republic"
+    },
+    {
+        "guid": 7569756787637561334,
         "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034749&episodeid=2&eventtype=WF",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034725&episodeid=5&eventtype=WF",
+        "published": "2026-12-20T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": 7569756787637561334,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034726&episodeid=9&eventtype=WF",
+        "published": "2026-12-20T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": -6138697853388877097,
+        "title": "Forest fires in South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034734&episodeid=3&eventtype=WF",
+        "published": "2026-12-20T00:00:00",
+        "summary": "Forest fires in South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+    },
+    {
+        "guid": -6264978024284952662,
+        "title": "Forest fires in South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034738&episodeid=5&eventtype=WF",
+        "published": "2026-12-22T00:00:00",
+        "summary": "Forest fires in South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
+    },
+    {
+        "guid": 2330069162865122882,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034749&episodeid=3&eventtype=WF",
         "published": "2026-12-22T00:00:00",
         "summary": "Forest fires in Central African Republic",
         "event_type": "WF",
@@ -252,7 +528,7 @@
         "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
     },
     {
-        "guid": -4347783144124460048,
+        "guid": -5682449062029701992,
         "title": "Forest fires in Australia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1034753&episodeid=2&eventtype=WF",
         "published": "2026-12-22T00:00:00",
@@ -264,7 +540,31 @@
         "full_text": "GDACS Alert: Forest fires in Australia\nEvent Type: WF\nAlert Level: Green\nCountry: Australia\nDetails: Forest fires in Australia"
     },
     {
-        "guid": -7218985026740671495,
+        "guid": -8869061230661645968,
+        "title": "Forest fires in Central African Republic",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034739&episodeid=4&eventtype=WF",
+        "published": "2026-12-21T00:00:00",
+        "summary": "Forest fires in Central African Republic",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
+    },
+    {
+        "guid": -2223467692929646095,
+        "title": "Forest fires in Central African Republic, South Sudan",
+        "link": "https://www.gdacs.org/report.aspx?eventid=1034746&episodeid=3&eventtype=WF",
+        "published": "2026-12-21T00:00:00",
+        "summary": "Forest fires in Central African Republic, South Sudan",
+        "event_type": "WF",
+        "alert_level": "Green",
+        "country": "Central African Republic, South Sudan",
+        "severity": "Unknown",
+        "full_text": "GDACS Alert: Forest fires in Central African Republic, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, South Sudan\nDetails: Forest fires in Central African Republic, South Sudan"
+    },
+    {
+        "guid": -7673936574425635116,
         "title": "Earthquake in Indonesia",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584383&episodeid=1754476&eventtype=EQ",
         "published": "2026-12-25T21:52:23",
@@ -276,7 +576,7 @@
         "full_text": "GDACS Alert: Earthquake in Indonesia\nEvent Type: EQ\nAlert Level: Green\nCountry: Indonesia\nDetails: Earthquake in Indonesia"
     },
     {
-        "guid": -7083783014948557459,
+        "guid": -4037196813815649816,
         "title": "Earthquake in Mexico",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584342&episodeid=1754433&eventtype=EQ",
         "published": "2026-12-25T15:18:16",
@@ -288,7 +588,7 @@
         "full_text": "GDACS Alert: Earthquake in Mexico\nEvent Type: EQ\nAlert Level: Green\nCountry: Mexico\nDetails: Earthquake in Mexico"
     },
     {
-        "guid": 4119167354131884927,
+        "guid": 6827479277739566376,
         "title": "Earthquake in Kyrgyzstan",
         "link": "https://www.gdacs.org/report.aspx?eventid=1584335&episodeid=1754463&eventtype=EQ",
         "published": "2026-12-25T14:46:42",
@@ -298,305 +598,5 @@
         "country": "Kyrgyzstan",
         "severity": "Unknown",
         "full_text": "GDACS Alert: Earthquake in Kyrgyzstan\nEvent Type: EQ\nAlert Level: Green\nCountry: Kyrgyzstan\nDetails: Earthquake in Kyrgyzstan"
-    },
-    {
-        "guid": -1535846932730879373,
-        "title": "Earthquake in South Sandwich Islands Region",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1584307&episodeid=1754396&eventtype=EQ",
-        "published": "2026-12-25T11:45:56",
-        "summary": "Earthquake in South Sandwich Islands Region",
-        "event_type": "EQ",
-        "alert_level": "Green",
-        "country": "South Sandwich Islands Region",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Earthquake in South Sandwich Islands Region\nEvent Type: EQ\nAlert Level: Green\nCountry: South Sandwich Islands Region\nDetails: Earthquake in South Sandwich Islands Region"
-    },
-    {
-        "guid": -3851727457849604999,
-        "title": "Earthquake in Solomon Islands",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1584288&episodeid=1754379&eventtype=EQ",
-        "published": "2026-12-25T09:16:36",
-        "summary": "Earthquake in Solomon Islands",
-        "event_type": "EQ",
-        "alert_level": "Green",
-        "country": "Solomon Islands",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Earthquake in Solomon Islands\nEvent Type: EQ\nAlert Level: Green\nCountry: Solomon Islands\nDetails: Earthquake in Solomon Islands"
-    },
-    {
-        "guid": -7355552747673090991,
-        "title": "Tropical Cyclone ZITA-26",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=7&eventtype=TC",
-        "published": "2026-12-22T06:00:00",
-        "summary": "Tropical Cyclone ZITA-26",
-        "event_type": "TC",
-        "alert_level": "Green",
-        "country": "French Polynesia",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Tropical Cyclone ZITA-26\nEvent Type: TC\nAlert Level: Green\nCountry: French Polynesia\nDetails: Tropical Cyclone ZITA-26"
-    },
-    {
-        "guid": -800007704297223248,
-        "title": "Earthquake in Bolivia",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1584274&episodeid=1754361&eventtype=EQ",
-        "published": "2026-12-25T03:29:13",
-        "summary": "Earthquake in Bolivia",
-        "event_type": "EQ",
-        "alert_level": "Green",
-        "country": "Bolivia",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Earthquake in Bolivia\nEvent Type: EQ\nAlert Level: Green\nCountry: Bolivia\nDetails: Earthquake in Bolivia"
-    },
-    {
-        "guid": -1394562532980812639,
-        "title": "Earthquake in South Africa",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1584266&episodeid=1754352&eventtype=EQ",
-        "published": "2026-12-25T02:47:09",
-        "summary": "Earthquake in South Africa",
-        "event_type": "EQ",
-        "alert_level": "Green",
-        "country": "South Africa",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Earthquake in South Africa\nEvent Type: EQ\nAlert Level: Green\nCountry: South Africa\nDetails: Earthquake in South Africa"
-    },
-    {
-        "guid": 8958033467275391761,
-        "title": "Flood in Indonesia",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=152&eventtype=FL",
-        "published": "2026-10-24T01:00:00",
-        "summary": "Flood in Indonesia",
-        "event_type": "FL",
-        "alert_level": "Green",
-        "country": "Indonesia",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Flood in Indonesia\nEvent Type: FL\nAlert Level: Green\nCountry: Indonesia\nDetails: Flood in Indonesia"
-    },
-    {
-        "guid": -6886922719118640388,
-        "title": "Forest fires in Brazil",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034700&episodeid=10&eventtype=WF",
-        "published": "2026-12-10T00:00:00",
-        "summary": "Forest fires in Brazil",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Brazil",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Brazil\nEvent Type: WF\nAlert Level: Green\nCountry: Brazil\nDetails: Forest fires in Brazil"
-    },
-    {
-        "guid": -5767803420652948594,
-        "title": "Forest fires in South Sudan, Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034547&episodeid=26&eventtype=WF",
-        "published": "2026-12-11T00:00:00",
-        "summary": "Forest fires in South Sudan, Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "South Sudan, Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in South Sudan, Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Central African Republic\nDetails: Forest fires in South Sudan, Central African Republic"
-    },
-    {
-        "guid": -8580136707664761624,
-        "title": "Forest fires in Central African Republic, South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=35&eventtype=WF",
-        "published": "2026-12-12T00:00:00",
-        "summary": "Forest fires in Central African Republic, South Sudan",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic, South Sudan",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, South Sudan\nDetails: Forest fires in Central African Republic, South Sudan"
-    },
-    {
-        "guid": -5409058900426742190,
-        "title": "Forest fires in South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034684&episodeid=9&eventtype=WF",
-        "published": "2026-12-12T00:00:00",
-        "summary": "Forest fires in South Sudan",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "South Sudan",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
-    },
-    {
-        "guid": 5590076679065970889,
-        "title": "Forest fires in Ethiopia, South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034715&episodeid=5&eventtype=WF",
-        "published": "2026-12-12T00:00:00",
-        "summary": "Forest fires in Ethiopia, South Sudan",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Ethiopia, South Sudan",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Ethiopia, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Ethiopia, South Sudan\nDetails: Forest fires in Ethiopia, South Sudan"
-    },
-    {
-        "guid": 8178307185149475335,
-        "title": "Forest fires in Central African Republic, Chad",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034650&episodeid=11&eventtype=WF",
-        "published": "2026-12-13T00:00:00",
-        "summary": "Forest fires in Central African Republic, Chad",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic, Chad",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic, Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, Chad\nDetails: Forest fires in Central African Republic, Chad"
-    },
-    {
-        "guid": 3461470188210892794,
-        "title": "Forest fires in Nigeria",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034657&episodeid=7&eventtype=WF",
-        "published": "2026-12-13T00:00:00",
-        "summary": "Forest fires in Nigeria",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Nigeria",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Nigeria\nEvent Type: WF\nAlert Level: Green\nCountry: Nigeria\nDetails: Forest fires in Nigeria"
-    },
-    {
-        "guid": 8600188586705306394,
-        "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034713&episodeid=10&eventtype=WF",
-        "published": "2026-12-13T00:00:00",
-        "summary": "Forest fires in Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
-    },
-    {
-        "guid": 2190967337731593051,
-        "title": "Forest fires in Central African Republic, Chad",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034717&episodeid=8&eventtype=WF",
-        "published": "2026-12-19T00:00:00",
-        "summary": "Forest fires in Central African Republic, Chad",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic, Chad",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic, Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, Chad\nDetails: Forest fires in Central African Republic, Chad"
-    },
-    {
-        "guid": 5024641352323638825,
-        "title": "Forest fires in Cameroon",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034718&episodeid=8&eventtype=WF",
-        "published": "2026-12-19T00:00:00",
-        "summary": "Forest fires in Cameroon",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Cameroon",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Cameroon\nEvent Type: WF\nAlert Level: Green\nCountry: Cameroon\nDetails: Forest fires in Cameroon"
-    },
-    {
-        "guid": -8948646687373894141,
-        "title": "Forest fires in Chad",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034741&episodeid=4&eventtype=WF",
-        "published": "2026-12-19T00:00:00",
-        "summary": "Forest fires in Chad",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Chad",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Chad\nEvent Type: WF\nAlert Level: Green\nCountry: Chad\nDetails: Forest fires in Chad"
-    },
-    {
-        "guid": 2191996790231524692,
-        "title": "Forest fires in Côte d'Ivoire",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034742&episodeid=2&eventtype=WF",
-        "published": "2026-12-19T00:00:00",
-        "summary": "Forest fires in Côte d'Ivoire",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Côte d'Ivoire",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Côte d'Ivoire\nEvent Type: WF\nAlert Level: Green\nCountry: Côte d'Ivoire\nDetails: Forest fires in Côte d'Ivoire"
-    },
-    {
-        "guid": 2284505706602512082,
-        "title": "Forest fires in South Sudan, Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=6&eventtype=WF",
-        "published": "2026-12-20T00:00:00",
-        "summary": "Forest fires in South Sudan, Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "South Sudan, Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in South Sudan, Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan, Central African Republic\nDetails: Forest fires in South Sudan, Central African Republic"
-    },
-    {
-        "guid": -7623853395756121036,
-        "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034725&episodeid=4&eventtype=WF",
-        "published": "2026-12-20T00:00:00",
-        "summary": "Forest fires in Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
-    },
-    {
-        "guid": -7623853395756121036,
-        "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034726&episodeid=8&eventtype=WF",
-        "published": "2026-12-20T00:00:00",
-        "summary": "Forest fires in Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
-    },
-    {
-        "guid": 6875551930716919152,
-        "title": "Forest fires in South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034734&episodeid=2&eventtype=WF",
-        "published": "2026-12-20T00:00:00",
-        "summary": "Forest fires in South Sudan",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "South Sudan",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: South Sudan\nDetails: Forest fires in South Sudan"
-    },
-    {
-        "guid": 4912587197326762058,
-        "title": "Forest fires in Senegal",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034740&episodeid=3&eventtype=WF",
-        "published": "2026-12-20T00:00:00",
-        "summary": "Forest fires in Senegal",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Senegal",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Senegal\nEvent Type: WF\nAlert Level: Green\nCountry: Senegal\nDetails: Forest fires in Senegal"
-    },
-    {
-        "guid": -3699946927284752507,
-        "title": "Forest fires in Central African Republic",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034739&episodeid=3&eventtype=WF",
-        "published": "2026-12-21T00:00:00",
-        "summary": "Forest fires in Central African Republic",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic\nDetails: Forest fires in Central African Republic"
-    },
-    {
-        "guid": 5634239694626714871,
-        "title": "Forest fires in Central African Republic, South Sudan",
-        "link": "https://www.gdacs.org/report.aspx?eventid=1034746&episodeid=2&eventtype=WF",
-        "published": "2026-12-21T00:00:00",
-        "summary": "Forest fires in Central African Republic, South Sudan",
-        "event_type": "WF",
-        "alert_level": "Green",
-        "country": "Central African Republic, South Sudan",
-        "severity": "Unknown",
-        "full_text": "GDACS Alert: Forest fires in Central African Republic, South Sudan\nEvent Type: WF\nAlert Level: Green\nCountry: Central African Republic, South Sudan\nDetails: Forest fires in Central African Republic, South Sudan"
     }
 ]
